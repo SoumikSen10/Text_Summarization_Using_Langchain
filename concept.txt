@@ -1,0 +1,23 @@
+Suppose you have a set of documents (PDFs, Notion pages, customer questions, etc.) and you want to summarize the content.
+
+
+LLMs are a great tool for this given their proficiency in understanding and synthesizing text.
+
+In the context of retrieval-augmented generation, summarizing text can help distill the information in a large number of retrieved documents to provide context for a LLM.
+
+In this walkthrough we'll go over how to summarize content from multiple documents using LLMs.
+
+a) Using language models
+
+b) Using document loaders, specifically the WebBaseLoader from LangChain to load content from an HTML webpage.
+
+c) Three ways to summarize or otherwise combine documents :
+
+    i) Stuff, which simply concatenates documents into a prompt.
+
+    ii) Map-Reduce, which splits documents into batches, summarizes those, and then summarizes the summaries.
+
+    iii) Refine, which updates a rolling summary be iterating over the documents in a sequence.
+
+
+
